@@ -407,7 +407,7 @@ footer{position:relative;margin-top:72px;border-top:1px solid var(--line-dark);p
         <div class="row">
           <button class="btn btn-teal" id="copyBrief" type="button">Copiar briefing</button>
           <button class="btn btn-ghost" id="dlBrief" type="button">Baixar .txt</button>
-          <a class="btn btn-ghost" id="mailBrief" href="mailto:?subject=Briefing%20—%20LA%20Consultoria">Abrir no e-mail →</a>
+          <a class="btn btn-ghost" id="mailBrief" href="mailto:contato@laconsultoria.dev.br?subject=Briefing%20—%20LA%20Consultoria">Abrir no e-mail →</a>
         </div>
         <p id="copyMsg" style="margin-top:12px;color:#7EE8D2;font-weight:700" aria-live="polite"></p>
       </div>
@@ -461,7 +461,7 @@ footer{position:relative;margin-top:72px;border-top:1px solid var(--line-dark);p
       'Processo que mais consome tempo hoje:\n'+(proc||'—')+'\n\n'+
       'Próximo passo desejado: mapear a oportunidade e desenhar uma primeira entrega com escopo claro.';
     out.textContent=current;
-    mail.href='mailto:?subject='+encodeURIComponent('Briefing — '+tipo+' — LA Consultoria')+'&body='+encodeURIComponent(current);
+    mail.href='mailto:contato@laconsultoria.dev.br?subject='+encodeURIComponent('Briefing — '+tipo+' — LA Consultoria')+'&body='+encodeURIComponent(current);
     return current;
   }
   if(form){ form.addEventListener('submit',function(e){ e.preventDefault(); buildBrief(); msg.textContent='Briefing gerado — revise ao lado e envie pelo seu canal.'; out.scrollIntoView({behavior:'smooth',block:'center'}); });
